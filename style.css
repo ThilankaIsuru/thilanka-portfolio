@@ -41,3 +41,17 @@ h1{font:500 clamp(3.5rem,7.2vw,7.5rem)/1.03 Georgia,serif;letter-spacing:-.083em
 @media(max-width:690px){header{position:static}html{scroll-padding-top:15px}.header{display:grid}.header nav{justify-content:flex-start;flex-wrap:wrap;gap:2px 13px}.header nav a{font-size:1.15rem}.masthead{padding-top:28px}.bio,.aboutspread{grid-template-columns:1fr;gap:14px}.strip{grid-template-columns:1fr 1.2fr}.think{display:none}.frame{height:clamp(135px,30vw,190px)}.sectionhead{flex-wrap:wrap}.grid{gap:18px}.stackgrid,.certgrid{grid-template-columns:1fr;gap:8px}.repos{grid-template-columns:1fr}.work,.archive,.learning,.aboutspread{padding-block:28px}.frame span{font-size:1.13rem}}
 @media(max-width:460px){.grid{grid-template-columns:1fr}.grid article{grid-template-columns:.62fr 1fr;gap:12px}.mini{width:90%;padding:6px}.swatch{min-height:116px}.copy small{font-size:.77rem}.copy h3{font-size:1.22rem}}
 @media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
+
+/* Hand lettering for titles, rounded handwriting for longer passages. */
+body{font-family:Notes,system-ui,sans-serif;font-size:1.16rem;line-height:1.5}
+h1{font:clamp(4.2rem,8.5vw,7.8rem)/1 Hand,cursive;letter-spacing:-.055em}
+h1 em{font-style:normal}
+h2{font:clamp(2.8rem,5vw,4.25rem)/1.05 Hand,cursive;letter-spacing:-.035em}
+.copy h3,.learning h3,.repos h3{font:1.9rem/1.08 Hand,cursive;letter-spacing:-.02em}
+.repos h3{font-size:1.6rem}.copy p,.repos p,.learning p,.process p{font-size:1.12rem}
+.byline,small{font:1rem/1.45 Notes,system-ui,sans-serif;letter-spacing:.025em}
+.techlist{list-style:none;display:flex;flex-wrap:wrap;gap:8px;padding:0;margin:14px 0 0}
+.techlist li{display:inline-flex;align-items:center;gap:7px;padding:4px 9px;background:white;border:1px solid var(--rule);border-radius:5px;font-size:1.04rem}
+.icon{display:block;width:20px;height:20px;flex:none}
+.socials a{display:inline-flex;align-items:center;gap:8px;min-height:44px}
+.icon-paper{display:grid;place-items:center;width:27px;height:27px;background:var(--cream);border-radius:5px}
