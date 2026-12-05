@@ -55,3 +55,19 @@ header a:hover{color:var(--teal)}nav{gap:18px}.contacttab,.socials a{border:var(
 .stackgrid article:nth-child(2){background:#cbe6d7}.stackgrid article:nth-child(3){background:#f6d4ae}.learning h3{font:2rem/1.1 Hand;margin-bottom:6px}.certband{background:#f4edda;border-block:var(--border)}.certgrid article{background:#fffdf6;border-left:9px solid var(--teal)}.certgrid article+article{border-left-color:#cf8154}.certgrid small{font-size:.98rem}.connect{background:#e4e1ee;border-top:var(--border)}.socials a{background:#fffdf3;color:var(--ink);text-decoration:none}.socials a:hover,.contacttab:hover{background:#ffe699}.socials{gap:12px}.socials a:nth-child(2){background:#c4deef}.socials a:nth-child(3){background:#cce4d0}
 @media(max-width:880px){.header{flex-wrap:wrap;gap:8px;padding-block:10px}nav{gap:12px}.brandtag{display:none}}
 @media(max-width:700px){header{position:static}html{scroll-padding-top:14px}.header{display:grid;justify-content:stretch}.header nav{justify-content:flex-start;flex-wrap:wrap;gap:7px 14px;padding-bottom:3px}.header nav a{font-size:1.03rem}.header .contacttab{padding:0 8px}.brand{justify-self:start}.brandtag{display:inline}.stackgrid,.certgrid{gap:12px}}
+
+/* The cover and navigation share a single sheet of notebook paper. */
+header,.cover{background-color:var(--cream);background-image:linear-gradient(#776a4720 1px,transparent 1px),linear-gradient(90deg,#776a4714 1px,transparent 1px);background-size:26px 26px}
+header{border-bottom:1px dashed #9a8d77}
+.brandtag{background:#cfe5dc;transform:rotate(-3deg)}
+.header nav a{font:1.48rem/1.15 Hand,cursive;padding:4px 1px}
+.header nav .contacttab,.button{background:var(--yellow);color:var(--ink);border:var(--border);border-radius:5px 8px 5px 6px;box-shadow:2px 3px var(--ink);padding:5px 12px}
+.button{font:1.55rem Hand;padding:6px 18px}
+.button:hover,.header nav .contacttab:hover{background:#ffe694;color:var(--ink)}
+.cover{border-bottom:2px solid var(--ink)}.cover .letter h1 em{position:relative;isolation:isolate}
+.cover .letter h1 em:after{content:"";position:absolute;z-index:-1;bottom:13%;left:0;width:103%;height:24%;background:var(--yellow);transform:rotate(-3deg)}
+.cover mark{background:#cfe5dc}.coverart{background:#fffdf4}
+.sectionhead h2,.learning h2,.about h2{font-family:Hand,cursive}
+.socials a[href*="instagram.com"]{background:#f2cadd}
+@media(max-width:880px){.header nav{column-gap:12px}.header nav a{font-size:1.32rem}}
+@media(max-width:700px){.header nav{gap:4px 14px}.header nav a{font-size:1.22rem}.header nav .contacttab{padding:1px 8px}}
