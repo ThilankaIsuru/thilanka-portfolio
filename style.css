@@ -75,3 +75,8 @@ h2{font:clamp(2.8rem,5vw,4.25rem)/1.05 Hand,cursive;letter-spacing:-.035em}
 .site-footer :focus-visible{outline-color:#ffdc92}
 @media(max-width:800px){.footer-grid{grid-template-columns:1.05fr .75fr 1fr;gap:20px}.footer-socials{grid-template-columns:1fr}}
 @media(max-width:600px){.footer-grid{grid-template-columns:1fr 1fr;gap:25px 14px;padding:29px 0 22px}.footer-identity{grid-column:1/-1}.footer-nav a,.footer-socials a{min-height:44px}.footer-socials{gap:0}.footer-bottom{font-size:.94rem}}
+
+.grid #frostbell-fortune{grid-column:1/-1;grid-template-columns:1fr 1fr;align-items:center;gap:30px}
+#frostbell-fortune img{display:block;width:100%;height:auto;border:1px solid var(--ink)}
+#frostbell-fortune>a{cursor:zoom-in}
+@media(max-width:740px){.grid #frostbell-fortune{grid-template-columns:1fr;gap:12px}}

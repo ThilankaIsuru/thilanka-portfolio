@@ -10,3 +10,5 @@ This is Thilanka Isuru Ranasinghe’s static portfolio. Edit the HTML and CSS be
 ## AI contribution log
 
 - 2026-12-05 — Codex corrected the academic profile in the homepage byline, About section, footer, and metadata, and added these project instructions. Earlier AI-assisted site edits are recorded in Git history.
+
+- 2026-12-12 — Codex added Frostbell Fortune to Projects with a gameplay screenshot and expandable build notes.
